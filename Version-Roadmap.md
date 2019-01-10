@@ -2,6 +2,11 @@
 
 _A rough idea of where Ed is headed..._
 
+## 1.0.x
+* Small fixes, documentation, etc. that I catch while getting up to full speed on the codebase
+
+## 1.1.x
+* Semantic HTML rewrite, esp. sectioning semantics (non-semantic `<div>` elements will remain until 3.0 version)
 
 ## 1.2.x
 * Non-destructively remove inline JavaScript
@@ -31,4 +36,3 @@ _A rough idea of where Ed is headed..._
 ## 3.1.x
 * Progressive web app foundations
 * Caching, offline
-
