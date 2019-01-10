@@ -1,0 +1,34 @@
+# Ed Version Roadmap
+
+_A rough idea of where Ed is headed..._
+
+
+## 1.2.x
+* Non-destructively remove inline JavaScript
+* Refactor JavaScript files to leverage event listeners, etc. 
+
+## 1.3.x
+* `<head>` metadata broken up into smaller includes
+* include `prefix`  attributes for OpenGraph and Dublin Core metadata
+* Facebook/analytics isolation?
+
+## 2.0.x
+* Go all in on Gem-based theme
+* Move inlined content, URLs, identifiers (e.g., Alex’s Facebook stuff) as parameters into `_config.yml` under an `ed` namespace?
+* Add checks across all includes and layouts for presence of any namespaces parameters
+* Rewrite and version (1.0, 2.0) documentation to steer users away from all of the directory copying, etc. Only need to do that when overriding an include, template, etc. that’s part of the gem-based theme
+* Move to new `jekyll-theme-ed` repo and Gem (in keeping with the convention for naming Jekyll themes as Gems; see [Themes documentation on Jekyll](https://jekyllrb.com/docs/themes/#creating-a-gem-based-theme))
+* Create a separate `ed-starter` repo that contains only `_texts` (using `.keep`), `_config.yml`, and `Gemfile`; perhaps also 404, search, etc.
+* Create a parallel `ed-demo` repo that keeps the structure of the current, full `ed` repo; 
+* Clean up the `ed` repo to remove all of that unnecessary content from the Gem; update the `.gemspec` file accordingly
+* Unclear to me at the moment what to do with `optional` directory and its contents, or the place those have in the Ed project
+
+## 3.0.x
+* Structural template rewrite
+* Style sheet rewrite and new look > move away from the Poole/Lanyon theme
+* Vanilla JavaScript
+
+## 3.1.x
+* Progressive web app foundations
+* Caching, offline
+
