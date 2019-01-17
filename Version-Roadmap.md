@@ -4,6 +4,7 @@ _A rough idea of where Ed is headed..._
 
 ## 1.0.x
 * Small fixes, documentation, etc. that I catch while getting up to full speed on the codebase
+* Whitespace normalization (#8)
 
 ## 1.1.x
 * Semantic HTML rewrite, esp. sectioning semantics (non-semantic `<div>` elements will remain until 3.0 version)
