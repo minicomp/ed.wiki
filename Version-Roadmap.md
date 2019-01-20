@@ -10,10 +10,13 @@ _A rough idea of where Ed is headed..._
 * Semantic HTML rewrite, esp. sectioning semantics (non-semantic `<div>` elements will remain until 3.0 version)
 
 ## 1.2.x
+* Revisit CSS for accessibility and touch-screen friendliness (see for e.g., [this issue](https://github.com/minicomp/ed/issues/4))
+
+## 1.3.x
 * Non-destructively remove inline JavaScript
 * Refactor JavaScript files to leverage event listeners, etc. 
 
-## 1.3.x
+## 1.4.x
 * `<head>` metadata broken up into smaller includes
 * include `prefix`  attributes for OpenGraph and Dublin Core metadata
 * Facebook/analytics isolation?
