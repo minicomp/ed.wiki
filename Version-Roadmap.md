@@ -33,9 +33,10 @@ _A rough idea of where Ed is headed..._
 * Unclear to me at the moment what to do with `optional` directory and its contents, or the place those have in the Ed project
 
 ## 3.0.x
+* Rewrite as necessary to conform to Jekyll 4.x release (in pre-beta form as of August 12, 2019)
 * Structural template rewrite
 * Style sheet rewrite and new look > move away from the Poole/Lanyon theme
-* Vanilla JavaScript
+* Vanilla JavaScript (no more third-party dependencies)
 
 ## 3.1.x
 * Progressive web app foundations
