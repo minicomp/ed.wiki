@@ -2,7 +2,7 @@
 
 _A rough idea of where Ed is headed..._
 
-## 1.0.x
+## ✅ 1.0.3
 * Small fixes, documentation, etc. that I catch while getting up to full speed on the codebase
 * Whitespace normalization ([#8](https://github.com/minicomp/ed/pull/8))
 
