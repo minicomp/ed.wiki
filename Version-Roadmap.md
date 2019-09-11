@@ -8,6 +8,7 @@ _A rough idea of where Ed is headed..._
 
 ## [1.1.0](https://github.com/minicomp/ed/tree/html-improvements)
 * Modernization and simplification of `<head>` semantics and metadata
+* Include `prefix` attributes for OpenGraph and Dublin Core metadata
 
 ## 1.2.x
 * Semantic HTML rewrite, esp. sectioning semantics (non-semantic `<div>` elements will remain until 3.0 version)
@@ -19,13 +20,10 @@ _A rough idea of where Ed is headed..._
 * Non-destructively remove inline JavaScript
 * Refactor JavaScript files to leverage event listeners, etc. 
 
-## 1.5.x
-* `<head>` metadata broken up into smaller includes
-* include `prefix`  attributes for OpenGraph and Dublin Core metadata
-* Facebook/analytics isolation?
-
 ## 2.0.x
 * Go all in on Gem-based theme
+* Facebook/analytics isolation?
+* `<head>` metadata better organized in relation to the default theme
 * Move inlined content, URLs, identifiers (e.g., Alex’s Facebook stuff) as parameters into `_config.yml` under an `ed` namespace?
 * Add checks across all includes and layouts for presence of any namespaces parameters
 * Rewrite and version (1.0, 2.0) documentation to steer users away from all of the directory copying, etc. Only need to do that when overriding an include, template, etc. that’s part of the gem-based theme
