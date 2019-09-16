@@ -6,11 +6,11 @@ _A rough idea of where Ed is headed..._
 * Small fixes, documentation, etc. that I catch while getting up to full speed on the codebase
 * Whitespace normalization ([#8](https://github.com/minicomp/ed/pull/8))
 
-## [1.1.0](https://github.com/minicomp/ed/tree/html-improvements)
+## ✅ [1.1.0](https://github.com/minicomp/ed/releases/tag/v1.1.0)
 * Modernization and simplification of `<head>` semantics and metadata
 * Include `prefix` attributes for OpenGraph and Dublin Core metadata
 
-## 1.2.x
+## [1.2.x](https://github.com/minicomp/ed/tree/html-improvements)
 * Semantic HTML rewrite, esp. sectioning semantics (non-semantic `<div>` elements will remain until 3.0 version)
 
 ## 1.3.x
