@@ -13,6 +13,8 @@ _A rough idea of where Ed is headed..._
 
 ## [1.2.x](https://github.com/minicomp/ed/tree/html-improvements)
 * Semantic HTML rewrite, esp. sectioning semantics (non-semantic `<div>` elements will remain until 3.0 version)
+* Correct idiosyncrasies/inconsistencies in templates, particularly classes (e.g., `.poetry` vs. `.poem`, `.byline` vs. `.citation`)
+* Backward-compatible adjustments to CSS _only_ to prevent improved semantics from affecting visual presentation; nothing should look any different in `1.2.x`
 
 ## 1.3.x
 * Revisit CSS for accessibility and touch-screen friendliness (see for e.g., [this issue](https://github.com/minicomp/ed/issues/4))
