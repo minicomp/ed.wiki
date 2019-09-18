@@ -9,6 +9,7 @@ _A rough idea of where Ed is headed..._
 ## ✅ [1.1.0](https://github.com/minicomp/ed/releases/tag/v1.1.0)
 * Modernization and simplification of `<head>` semantics and metadata
 * Include `prefix` attributes for OpenGraph and Dublin Core metadata
+* `<head>` metadata better organized in relation to the default theme
 
 ## [1.2.x](https://github.com/minicomp/ed/tree/html-improvements)
 * Semantic HTML rewrite, esp. sectioning semantics (non-semantic `<div>` elements will remain until 3.0 version)
@@ -23,17 +24,18 @@ _A rough idea of where Ed is headed..._
 ## 2.0.x
 * Go all in on Gem-based theme
 * Facebook/analytics isolation?
-* `<head>` metadata better organized in relation to the default theme
 * Move inlined content, URLs, identifiers (e.g., Alex’s Facebook stuff) as parameters into `_config.yml` under an `ed` namespace?
 * Add checks across all includes and layouts for presence of any namespaces parameters
 * Rewrite and version (1.0, 2.0) documentation to steer users away from all of the directory copying, etc. Only need to do that when overriding an include, template, etc. that’s part of the gem-based theme
-* Move to new `jekyll-theme-ed` repo and Gem (in keeping with the convention for naming Jekyll themes as Gems; see [Themes documentation on Jekyll](https://jekyllrb.com/docs/themes/#creating-a-gem-based-theme))
-* Create a separate `ed-starter` repo that contains only `_texts` (using `.keep`), `_config.yml`, and `Gemfile`; perhaps also 404, search, etc.
-* Create a parallel `ed-demo` repo that keeps the structure of the current, full `ed` repo; 
-* Clean up the `ed` repo to remove all of that unnecessary content from the Gem; update the `.gemspec` file accordingly
+* Move to new `jekyll-theme-ed` repo and Gem (in keeping with the convention for naming Jekyll themes as Gems; see [Themes documentation on Jekyll](https://jekyllrb.com/docs/themes/#creating-a-gem-based-theme)). A separate repo, away from `minicomp/ed`, is necessary to introduce the breaking changes in 2.x without messing up older sites.
+* TODO: Investigate whether GitHub respects [Bundler version specifiers](https://bundler.io/v1.5/gemfile.html) when building `remote_theme` sites. If not, new repo will likely be `jekyll-theme-ed2`, in anticipation of `jekyll-theme-ed3` (see below).
+* Create a separate `ed-starter` orphan branch that contains only `_texts` (using `.keep`), `_config.yml`, and `Gemfile`; perhaps also 404, search, etc. GitHub pages will serve from that branch.
+* Create a parallel `jekyll-theme-ed-demo` repo that keeps the structure of the current, full `ed` repo; 
+* Clean up the `jekyll-theme-ed` repo to remove all of that unnecessary content from the Gem; update the `.gemspec` file accordingly
 * Unclear to me at the moment what to do with `optional` directory and its contents, or the place those have in the Ed project
 
 ## 3.0.x
+* Create new `jekyll-theme-ed3` repo and Gem (in keeping with the convention for naming Jekyll themes as Gems; see [Themes documentation on Jekyll](https://jekyllrb.com/docs/themes/#creating-a-gem-based-theme))
 * Rewrite as necessary to conform to Jekyll 4.x release (in pre-beta form as of August 12, 2019)
 * Structural template rewrite
 * Style sheet rewrite and new look > move away from the Poole/Lanyon theme
