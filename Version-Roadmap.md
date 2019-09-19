@@ -11,7 +11,7 @@ _A rough idea of where Ed is headed..._
 * Include `prefix` attributes for OpenGraph and Dublin Core metadata
 * `<head>` metadata better organized in relation to the default theme
 
-## ✅[1.2.0](https://github.com/minicomp/ed/releases/tag/v1.1.0)
+## ✅[1.2.0](https://github.com/minicomp/ed/releases/tag/v1.2.0)
 * Semantic HTML rewrite, esp. sectioning semantics (non-semantic `<div>` elements will remain until 3.0 version)
 * Correct idiosyncrasies/inconsistencies in templates, particularly classes (e.g., `.poetry` vs. `.poem`, `.byline` vs. `.citation`)
 * Backward-compatible adjustments to CSS _only_ to prevent improved semantics from affecting visual presentation; nothing should look any different in `1.2.x`
