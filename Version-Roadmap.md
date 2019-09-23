@@ -16,7 +16,7 @@ _A rough idea of where Ed is headed..._
 * Correct idiosyncrasies/inconsistencies in templates, particularly classes (e.g., `.poetry` vs. `.poem`, `.byline` vs. `.citation`)
 * Backward-compatible adjustments to CSS _only_ to prevent improved semantics from affecting visual presentation; nothing should look any different in `1.2.x`
 
-## 1.2.1
+## ✅[1.2.1](https://github.com/minicomp/ed/releases/tag/v1.2.1)
 * Improvements to README and other supporting files
 * Corrections to example Ed texts
 * Improvements to the `gemspec` file
