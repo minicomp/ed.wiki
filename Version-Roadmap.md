@@ -40,7 +40,8 @@ _A rough idea of where Ed is headed..._
 * Move to new `jekyll-theme-ed2` repo and Gem (in keeping with the convention for naming Jekyll themes as Gems; see [Themes documentation on Jekyll](https://jekyllrb.com/docs/themes/#creating-a-gem-based-theme)). A separate repo, away from `minicomp/ed`, is necessary to introduce the breaking changes in 2.x without messing up older sites.
 * GitHub does not appear to respect [Bundler version specifiers](https://bundler.io/v1.5/gemfile.html) when building `remote_theme` sites. So the repo will likely be `jekyll-theme-ed2`, in anticipation of `jekyll-theme-ed3` (see below).
 * Create a separate `ed-starter` orphan branch that contains only `_texts` (using `.keep`), `_config.yml`, and `Gemfile`; perhaps also 404, search, etc. GitHub pages will serve from that branch.
-* Maintain https://minicomp.github.io/ed/ as the project page for Ed., but serve from an orphaned `gh-pages` branch detailing the project's current and past versions. 
+* Maintain https://minicomp.github.io/ed/ as the project page for Ed., but serve from an orphaned `gh-pages` branch detailing the project's current and past versions
+* Accommodate advances to the project and also versioned URLs at something like `minicomp.github.io/ed/v1/`, `minicomp.github.io/ed/v2/`
 * Clean up the `jekyll-theme-ed2` repo to remove all of that unnecessary content from the Gem; update the `.gemspec` file accordingly
 * Unclear at the moment what to do with `optional` directory and its contents, or the place those have in the Ed project
 
