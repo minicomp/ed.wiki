@@ -45,6 +45,10 @@ _A rough idea of where Ed is headed..._
 * Clean up the `jekyll-theme-ed2` repo to remove all of that unnecessary content from the Gem; update the `.gemspec` file accordingly
 * Unclear at the moment what to do with `optional` directory and its contents, or the place those have in the Ed project
 
+## 2.1.x
+* Progressive web app foundations
+* Caching, offline
+
 ## 3.0.x
 * Create new `jekyll-theme-ed3` repo and Gem (in keeping with the convention for naming Jekyll themes as Gems; see [Themes documentation on Jekyll](https://jekyllrb.com/docs/themes/#creating-a-gem-based-theme))
 * Rewrite as necessary to conform to [Jekyll 4 release](https://jekyllrb.com/news/2019/08/20/jekyll-4-0-0-released/)
@@ -52,6 +56,3 @@ _A rough idea of where Ed is headed..._
 * Style sheet rewrite and new look > move away from the Poole/Lanyon theme
 * Vanilla JavaScript (no more third-party dependencies)
 
-## 3.1.x
-* Progressive web app foundations
-* Caching, offline
