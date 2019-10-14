@@ -33,8 +33,9 @@ _A rough idea of where Ed is headed..._
 * Refactor JavaScript files to leverage event listeners, etc. 
 
 ## 2.0.x
+* Rewrite as necessary to conform to [Jekyll 4 release](https://jekyllrb.com/news/2019/08/20/jekyll-4-0-0-released/)
 * Go all in on Gem-based theme
-* Facebook/analytics isolation?
+* Facebook/analytics isolation
 * Move inlined content, URLs, identifiers (e.g., Alex’s Facebook stuff) as parameters into `_config.yml` under an `ed` namespace?
 * Add checks across all includes and layouts for presence of any namespaces parameters
 * Rewrite and version (1.0, 2.0) documentation to steer users away from all of the directory copying, etc. Only need to do that when overriding an include, template, etc. that’s part of the gem-based theme
@@ -52,7 +53,6 @@ _A rough idea of where Ed is headed..._
 
 ## 3.0.x
 * Create new `jekyll-theme-ed3` repo and Gem (in keeping with the convention for naming Jekyll themes as Gems; see [Themes documentation on Jekyll](https://jekyllrb.com/docs/themes/#creating-a-gem-based-theme))
-* Rewrite as necessary to conform to [Jekyll 4 release](https://jekyllrb.com/news/2019/08/20/jekyll-4-0-0-released/)
 * Structural template rewrite
 * Style sheet rewrite and new look > move away from the Poole/Lanyon theme
 * Vanilla JavaScript (no more third-party dependencies)
