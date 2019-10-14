@@ -26,6 +26,7 @@ _A rough idea of where Ed is headed..._
 * Apply more uniform comment styles and spacing
 * Improve organization of styles
 * Revisit CSS for accessibility and touch-screen friendliness (see for e.g., [this issue](https://github.com/minicomp/ed/issues/4))
+* Improve keyboard accessibility for navigation (see [this pull request](https://github.com/minicomp/ed/pull/14)
 
 ## 1.4.x
 * Non-destructively remove inline JavaScript
