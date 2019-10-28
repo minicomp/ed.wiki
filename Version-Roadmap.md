@@ -25,12 +25,15 @@ _A rough idea of where Ed is headed..._
 * Clean up CSS formatting
 * Apply more uniform comment styles and spacing
 * Improve organization of styles
-* Revisit CSS for accessibility and touch-screen friendliness (see for e.g., [this issue](https://github.com/minicomp/ed/issues/4))
-* Improve keyboard accessibility for navigation (see [this pull request](https://github.com/minicomp/ed/pull/14)
+* Reduce style duplication/in-block overrides
 
 ## 1.4.x
 * Non-destructively remove inline JavaScript
-* Refactor JavaScript files to leverage event listeners, etc. 
+* Refactor JavaScript files to leverage event listeners, etc.
+
+## 1.5.x
+* Revisit CSS for accessibility and touch-screen friendliness (see for e.g., [this issue](https://github.com/minicomp/ed/issues/4))
+* Improve keyboard accessibility for navigation (see [this pull request](https://github.com/minicomp/ed/pull/14))
 
 ## 2.0.x
 * Rewrite as necessary to conform to [Jekyll 4 release](https://jekyllrb.com/news/2019/08/20/jekyll-4-0-0-released/)
