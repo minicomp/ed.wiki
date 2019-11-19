@@ -21,7 +21,7 @@ _A rough idea of where Ed is headed..._
 * Corrections to example Ed texts
 * Improvements to the `gemspec` file
 
-## 1.3.x
+## ✅[1.3.0](https://github.com/minicomp/ed/releases/tag/v1.3.0)
 * Clean up CSS formatting
 * Apply more uniform comment styles and spacing
 * Improve organization of styles
