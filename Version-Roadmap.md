@@ -1,6 +1,6 @@
 # Ed Version Roadmap
 
-_A rough idea of where Ed is headed..._
+_A rough idea of where Ed is headed. [Jump to current work.](#14x)_
 
 ## ✅ [1.0.3](https://github.com/minicomp/ed/releases/tag/v1.0.3)
 * Small fixes, documentation, etc. that I catch while getting up to full speed on the codebase
